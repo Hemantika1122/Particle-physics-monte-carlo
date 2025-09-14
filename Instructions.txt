@@ -1,0 +1,6 @@
+In Practicum 3 : You must choose one (or more! ) exercise among the ones proposed in sections 2.1, 2.2, 2.3, 2.4, 3, 4, 5.1+5.2, 6.1, 6.2 then design,  
+implement and test the random generator(s). You will upload your final work as a ZIP archive with your Python modules and programs and a (not so short) 
+report in PDF format. In your report, it is expected that you explain the most important details about the design and implementation of your code. 
+You should also report on the validation tests you have achieved and the most significant results you have obtained (statistical analysis, histograms, 
+comparison with theorical expectations...). You are allowed to do a collective work provided that all participants contribute at some balanced level. 
+Distinct groups may find an interest to share some parts of their work. This should be justified and reported.
